@@ -1,5 +1,3 @@
-# CitySDK Node API
-
 This project is a port of the CitySDK Javascript version which could only be used in the client side (browsers).
 
 Now, users can use the language of their choice or use cURL to retreive data using [CitySDK](http://uscensusbureau.github.io/citysdk/).
@@ -27,9 +25,7 @@ curl --user yourApiKey: http://citysdk.commerce.gov
 
 | Path | Method | Request Data | Description |
 | :--- | :--- | :--- | :--- |
-| `/census/geo` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Returns GeoJSON data
-| `/census/api` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Returns GeoJSON with Census data |
-| `/census/aliases` | `GET` |  | Returns a map of alias -> variable |
+| `/` | `POST` | `JSON` [Request object](http://uscensusbureau.github.io/citysdk/guides/censusModule.html#theRequestObjectInDetail) | Returns GeoJSON with data from the Census API |
 | `/census/alias-to-variable` | `GET` | Comma separated aliases. Example: `?aliases=income,population` | Returns a map of alias -> variable for the given parameter values |
 | `/census/variable-to-alias` | `GET` | Comma separated variables. Example: `?variables=P0010001,P0110022` | Returns a map of variable -> alias for the given parameter values |
 
