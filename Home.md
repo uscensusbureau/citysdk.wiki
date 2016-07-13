@@ -1,5 +1,6 @@
 # Welcome the City SDK wiki!
 
 ## Guides
-[Node API Guide](/API-Guide)
-[JavaScript SDK Guide](/JavaScript-SDK-Guide)
+
+1. [Node API Guide](https://github.com/uscensusbureau/citysdk/wiki/API-Guide)
+2. [JavaScript SDK Guide](/JavaScript-SDK-Guide)
