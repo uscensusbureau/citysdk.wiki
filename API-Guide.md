@@ -74,77 +74,11 @@ print response.json()
 
 ```
 
-**Result data**
-
-```json
-{
-  "blockGroup": "2", 
-  "zip": "21401", 
-  "level": "state", 
-  "sublevel": false, 
-  "variables": [
-    "NAME", 
-    "B19013_001E", 
-    "B01003_001E"
-  ], 
-  "tract": "706101", 
-  "county": "003", 
-  "state": "24", 
-  "api": "acs5", 
-  "place": "01600", 
-  "year": 2010, 
-  "lat": 38.9898034, 
-  "lng": -76.5501227, 
-  "data": [
-    {
-      "B01003_001E": "5696423", 
-      "NAME": "Maryland", 
-      "B19013_001E": "70647"
-    }
-  ], 
-  "geographyValidForAPI": true, 
-  "place_name": "Annapolis city"
-}
-```
-
-
 **Requesting GeoJSON and Census data using cURL**
 
 ```
 curl --user yourApiKey: -X POST \
 -H "Content-Type: application/json" \
--d '{"lat": 38.9047, "lng": -77.0164, "level": "state", "variables": ["income", "population"]}' \
-http://citysdk.commerce.gov/citysdk
-```
-
-**Result data**
-
-```json
-{
-  "lat": 38.9047,
-  "lng": -77.0164,
-  "level": "state",
-  "variables": [
-    "NAME",
-    "B19013_001E",
-    "B01003_001E"
-  ],
-  "api": "acs5",
-  "year": "2014",
-  "sublevel": false,
-  "state": "11",
-  "county": "001",
-  "tract": "004701",
-  "blockGroup": "2",
-  "place": "50000",
-  "place_name": "Washington city",
-  "geographyValidForAPI": true,
-  "data": [
-    {
-      "NAME": "District of Columbia",
-      "B19013_001E": "69235",
-      "B01003_001E": "633736"
-    }
-  ]
-}
+-d '{"variables": ["income", "population"], "level": "state", "state": "MD", "sublevel": true}' \
+http://citysdk.commerce.gov/
 ```
