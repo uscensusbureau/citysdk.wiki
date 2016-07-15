@@ -3,4 +3,4 @@ City SDK is a JavaScript tool developed by the U.S. Census Bureau to help develo
 ## How to Use
 
 1. [REST API](https://github.com/uscensusbureau/citysdk/wiki/API-Guide)
-2. [JavaScript SDK]()
+2. [JavaScript SDK](https://github.com/uscensusbureau/citysdk/wiki/JavaScript-SDK-Guide)
